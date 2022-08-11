@@ -1,0 +1,1 @@
+MojangSkin by [legopitstop](https://github.com/legopitstop) (c) 2022

@@ -1,0 +1,3 @@
+Planned features. If you have any feature requests feel free to share your ideas in the [Discussions tab](https://github.com/legopitstop/MojangSkin/discussions)
+
+- ...

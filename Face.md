@@ -1,6 +1,7 @@
 The face direction
 
 |value|
+|--|
 |FRONT|
 |BACK|
 |LEFT|
